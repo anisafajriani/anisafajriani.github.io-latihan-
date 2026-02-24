@@ -1,0 +1,218 @@
+* {
+  font-family: 'Times New Roman', Times, serif
+  padding: 0;
+  margin: 0;
+}
+
+.navigasi {
+  background-color: darkolivegreen;
+  background: linear-gradient(to right, yellow, red);
+  height: 50px;
+  left: 0;
+  right: 0;
+  color: white;
+  position: fixed;
+}
+
+.logo {
+  padding-left: 6%;
+  padding-top: 5px;
+  float: left;
+}
+.logo span {
+   color: black;
+    font-style: italic;
+}
+.menu {
+  margin-left: 60%;
+}
+.menu ul li {
+  list-style: none;
+  display: inline-block;
+  margin: 4%;
+  margin-top: 3%;
+}
+a {
+  text-decoration: none;
+  color: white;
+  font-size: large;
+  font-weight: bold;
+}
+.menu a:hover {
+  color: black;
+  font-style: italic;
+}
+.banner {
+  text-align: center;
+  background-color: rgb(175, 168, 74);
+  height: 710px;
+  right: 0;
+  left: 0;
+}
+.banner img {
+  width: 20%;
+  height: 47%;
+  padding-top: 110px;
+  padding-bottom: 40px;
+}
+.banner p {
+  padding: 20px;
+}
+.banner span {
+    font-weight: bold;
+    color: white;
+    font-style: italic;
+  }
+.banner button {
+  border-style: none;
+  background-color: white;
+
+  border-radius: 50px;
+  width: 20%;
+  padding: 10px;
+}
+.banner button:hover {
+  border: 1px solid lightgoldenrodyellow;
+  color: white;
+  background-color: darkolivegreen;
+    background: linear-gradient(to right, yellow, red, yellow);
+  font-style: italic;
+}
+.box-pendidikan {
+  text-align: center;
+  height: 620px;
+  padding-top: 90px;
+  padding-bottom: -5px;
+  background-color: darkkhaki
+}
+.box-pendidikan h1 {
+margin-top: 1%;
+margin-bottom: 2%;
+}
+
+
+.box-tengah img {
+  width: 42%;
+  height: 70;
+}
+.box-kiri img {
+  width: 30%;
+  height: 40%;
+  padding-bottom: 10px;
+}
+.box-kanan img {
+    width: 30%;
+  height: 40%;
+  padding-bottom: 10px;
+ padding-left: 5%;
+}
+.box-kiri,
+.box-tengah,
+.box-kanan {
+  width: 300px;
+  height: 320px;
+  margin: 50px 10px 2px 95px;
+  /** Jarak luar (margin) 70px atas, 40px kanan, 
+  20px bawah, 65px kiri**/
+  background-color: darkolivegreen;
+  text-align: center;
+  padding: 20px 18px;
+  /**Jarak dalam (padding) 20px atas-bawah, 18px kiri-kanan**/
+  /** ukuran ini bisa berubah sesuai dengan resolusi layar**/
+  float: left;
+  border-radius: 20px;
+  border: 0px solid black;
+}
+.box-kiri:hover:hover, .box-tengah:hover, .box-kanan:hover {
+   background:linear-gradient(to right, darkolivegreen, rgb(218, 218, 5), darkolivegreen);
+}
+
+.box-softskill {
+  text-align: center;
+  height: 613px;
+  padding-top: 90px;
+  background-color: darkseagreen
+}
+.box-softskill h1 {
+margin-top: 2%;
+}
+.box-softskill span {
+    font-weight: bold;
+    color: white;
+    font-style: italic;
+}
+.box-softskill .box-kiri,
+.box-softskill .box-tengah,
+.box-softskill .box-kanan {
+  width: 300px;
+  height: 320px;
+  margin: 60px 10px -10px 85px;
+  /** Jarak luar (margin) 70px atas, 40px kanan, 
+  20px bawah, 65px kiri**/
+  background-color: lightseagreen;
+  text-align: center;
+  padding: 20px 18px;
+  /**Jarak dalam (padding) 20px atas-bawah, 18px kiri-kanan**/
+  /** ukuran ini bisa berubah sesuai dengan resolusi layar**/
+  float: left;
+  border-radius: 20px;
+  border: 0px solid black;
+}
+.box-softskill .box-kiri:hover,
+.box-softskill .box-tengah:hover,
+.box-softskill .box-kanan:hover {
+  background-color: white;
+}
+.box-softskill .box-kiri img {
+  height: 50%;
+  width: 50%;
+}
+.box-softskill .box-kiri h4 {
+  font-weight: bold;
+  color: black;
+ margin: 5%;
+}
+.box-softskill .box-tengah img {
+  margin-top: 6%;
+  margin-bottom: 6%;
+}
+.box-softskill .box-tengah h4 {
+  font-weight: bold;
+  color: black;
+ margin: 5%;
+}
+.box-softskill .box-kanan img {
+   margin-top: 6%;
+  margin-bottom: 4%;
+}
+.box-softskill .box-kanan h4 {
+  font-weight: bold;
+  color: black;
+ margin: 5%;
+}
+.kontak {
+  text-align: center;
+  height: 520px;
+  background-color: rgb(163, 202, 96);
+  padding-top: 10%;
+}
+.kontak img {
+  width: 15%;
+  height: 20%;
+  margin: 3%;
+}
+.kontak h1 {
+  margin-top: 2%;
+}
+.footer {
+  height: 50px;
+  background-color: rgba(60, 58, 58, 0.6);
+  width: 100%;
+  text-align: center;
+  color: white;
+}
+.footer h3 {
+  margin-top: -7%;
+  padding-top: 1%;
+
+}
